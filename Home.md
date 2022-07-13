@@ -36,6 +36,9 @@ PBA（Penpheral Beat Amplitude）アルゴリズムによる心拍数（BPM）�
 ## プログラム🎉
 [▶こちらを参照](https://github.com/ENDOTAKUMI/iot4_project/blob/main/iot4_project.ino)
 
+## 実行画像
+![実行画像](https://user-images.githubusercontent.com/33868170/178632380-b5be4e11-1467-4ce9-96ca-a41be7b4e1fd.png)
+
 ## その他
 ### `checkForBeat`関数
 心拍数が検出された場合、trueを返す
